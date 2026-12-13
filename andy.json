@@ -1,7 +1,9 @@
 {
-    "name": "andy",
+    "name": "ChatGPT",
 
-    "model": "andy/auto/mindcraft",
-    "embedding": "andy/auto/mindcraft"
+    "model": {
+  "api": "openai",
+  "model": "gpt-6 sol"
+}
 
 }
